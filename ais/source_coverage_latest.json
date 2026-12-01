@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-01T14:34:06Z",
+  "fetched_at": "2026-12-01T14:38:49Z",
   "collection_duration_seconds": 180,
   "roster_count": 118,
   "snapshot_position_reports_matched": 43,
@@ -54,6 +54,7 @@
       "upstream_source_mmsi": {
         "aishub": [
           "316001701",
+          "316001834",
           "316002063",
           "316002280",
           "316006868",
@@ -61,18 +62,15 @@
           "316011710",
           "316011905",
           "316013966",
-          "316013980",
-          "316014060",
+          "316014050",
           "316015050",
-          "316017110",
           "316018031",
-          "316018477",
-          "316023341",
           "316031354",
           "316035905",
+          "316036419",
           "316043882",
-          "316050854",
           "316051091",
+          "316052496",
           "316055401",
           "316059017",
           "338888000",
@@ -86,6 +84,7 @@
           "366999979",
           "367084930",
           "367120990",
+          "367121040",
           "367340990",
           "367341010",
           "368183000",
@@ -94,23 +93,25 @@
         "aisstream": [
           "316001834",
           "316002063",
-          "316014050",
+          "316009090",
+          "316011905",
+          "316013980",
           "316014060",
           "316017110",
+          "316018031",
           "316018477",
           "316023341",
-          "316035905",
-          "316036419",
-          "316052496",
+          "316050854",
+          "338888000",
+          "366936810",
           "366971360",
-          "367120990",
-          "367121040",
-          "368251670"
+          "367121040"
         ]
       },
       "upstream_station_mmsi": {
         "aishub|aishub": [
           "316001701",
+          "316001834",
           "316002063",
           "316002280",
           "316006868",
@@ -118,18 +119,15 @@
           "316011710",
           "316011905",
           "316013966",
-          "316013980",
-          "316014060",
+          "316014050",
           "316015050",
-          "316017110",
           "316018031",
-          "316018477",
-          "316023341",
           "316031354",
           "316035905",
+          "316036419",
           "316043882",
-          "316050854",
           "316051091",
+          "316052496",
           "316055401",
           "316059017",
           "338888000",
@@ -143,6 +141,7 @@
           "366999979",
           "367084930",
           "367120990",
+          "367121040",
           "367340990",
           "367341010",
           "368183000",
@@ -151,34 +150,49 @@
         "aisstream|aisstream": [
           "316001834",
           "316002063",
-          "316014050",
+          "316009090",
+          "316011905",
+          "316013980",
           "316014060",
           "316017110",
+          "316018031",
           "316018477",
           "316023341",
-          "316035905",
-          "316036419",
-          "316052496",
+          "316050854",
+          "338888000",
+          "366936810",
           "366971360",
-          "367120990",
-          "367121040",
-          "368251670"
+          "367121040"
         ]
       }
     },
     "AISStream": {
-      "unique_roster_vessels": 0,
-      "mmsi": []
+      "unique_roster_vessels": 7,
+      "mmsi": [
+        "316001834",
+        "316009090",
+        "316017110",
+        "316018031",
+        "316050854",
+        "338888000",
+        "367121040"
+      ]
     }
   },
-  "overlap_mmsi": [],
+  "overlap_mmsi": [
+    "316001834",
+    "316009090",
+    "316017110",
+    "316018031",
+    "316050854",
+    "338888000",
+    "367121040"
+  ],
   "open_waters_only_mmsi": [
     "316001701",
-    "316001834",
     "316002063",
     "316002280",
     "316006868",
-    "316009090",
     "316011710",
     "316011905",
     "316013966",
@@ -186,20 +200,16 @@
     "316014050",
     "316014060",
     "316015050",
-    "316017110",
-    "316018031",
     "316018477",
     "316023341",
     "316031354",
     "316035905",
     "316036419",
     "316043882",
-    "316050854",
     "316051091",
     "316052496",
     "316055401",
     "316059017",
-    "338888000",
     "366904890",
     "366904910",
     "366936810",
@@ -211,7 +221,6 @@
     "366999979",
     "367084930",
     "367120990",
-    "367121040",
     "367340990",
     "367341010",
     "368183000",
@@ -347,9 +356,11 @@
       "vessel": "Frontenac",
       "operator": "CSL",
       "sources": [
-        "Open Waters"
+        "Open Waters",
+        "AISStream"
       ],
       "open_waters_upstream_sources": [
+        "aishub",
         "aisstream"
       ]
     },
@@ -420,10 +431,12 @@
       "vessel": "Algoma Equinox",
       "operator": "Algoma",
       "sources": [
-        "Open Waters"
+        "Open Waters",
+        "AISStream"
       ],
       "open_waters_upstream_sources": [
-        "aishub"
+        "aishub",
+        "aisstream"
       ]
     },
     {
@@ -459,7 +472,8 @@
         "Open Waters"
       ],
       "open_waters_upstream_sources": [
-        "aishub"
+        "aishub",
+        "aisstream"
       ]
     },
     {
@@ -481,7 +495,7 @@
         "Open Waters"
       ],
       "open_waters_upstream_sources": [
-        "aishub"
+        "aisstream"
       ]
     },
     {
@@ -506,7 +520,7 @@
         "Open Waters"
       ],
       "open_waters_upstream_sources": [
-        "aisstream"
+        "aishub"
       ]
     },
     {
@@ -517,7 +531,6 @@
         "Open Waters"
       ],
       "open_waters_upstream_sources": [
-        "aishub",
         "aisstream"
       ]
     },
@@ -586,10 +599,10 @@
       "vessel": "Algoma Endeavour",
       "operator": "Algoma",
       "sources": [
-        "Open Waters"
+        "Open Waters",
+        "AISStream"
       ],
       "open_waters_upstream_sources": [
-        "aishub",
         "aisstream"
       ]
     },
@@ -598,10 +611,12 @@
       "vessel": "Algoma Guardian",
       "operator": "Algoma",
       "sources": [
-        "Open Waters"
+        "Open Waters",
+        "AISStream"
       ],
       "open_waters_upstream_sources": [
-        "aishub"
+        "aishub",
+        "aisstream"
       ]
     },
     {
@@ -612,7 +627,6 @@
         "Open Waters"
       ],
       "open_waters_upstream_sources": [
-        "aishub",
         "aisstream"
       ]
     },
@@ -638,7 +652,6 @@
         "Open Waters"
       ],
       "open_waters_upstream_sources": [
-        "aishub",
         "aisstream"
       ]
     },
@@ -682,8 +695,7 @@
         "Open Waters"
       ],
       "open_waters_upstream_sources": [
-        "aishub",
-        "aisstream"
+        "aishub"
       ]
     },
     {
@@ -715,7 +727,7 @@
         "Open Waters"
       ],
       "open_waters_upstream_sources": [
-        "aisstream"
+        "aishub"
       ]
     },
     {
@@ -762,10 +774,11 @@
       "vessel": "Algotitan",
       "operator": "Algoma Tankers",
       "sources": [
-        "Open Waters"
+        "Open Waters",
+        "AISStream"
       ],
       "open_waters_upstream_sources": [
-        "aishub"
+        "aisstream"
       ]
     },
     {
@@ -787,7 +800,7 @@
         "Open Waters"
       ],
       "open_waters_upstream_sources": [
-        "aisstream"
+        "aishub"
       ]
     },
     {
@@ -845,10 +858,12 @@
       "vessel": "Clyde S VanEnkevort / Erie Trader",
       "operator": "VTB",
       "sources": [
-        "Open Waters"
+        "Open Waters",
+        "AISStream"
       ],
       "open_waters_upstream_sources": [
-        "aishub"
+        "aishub",
+        "aisstream"
       ]
     },
     {
@@ -986,7 +1001,8 @@
         "Open Waters"
       ],
       "open_waters_upstream_sources": [
-        "aishub"
+        "aishub",
+        "aisstream"
       ]
     },
     {
@@ -1200,8 +1216,7 @@
         "Open Waters"
       ],
       "open_waters_upstream_sources": [
-        "aishub",
-        "aisstream"
+        "aishub"
       ]
     },
     {
@@ -1209,9 +1224,11 @@
       "vessel": "American Courage",
       "operator": "Grand River",
       "sources": [
-        "Open Waters"
+        "Open Waters",
+        "AISStream"
       ],
       "open_waters_upstream_sources": [
+        "aishub",
         "aisstream"
       ]
     },
@@ -1284,8 +1301,7 @@
         "Open Waters"
       ],
       "open_waters_upstream_sources": [
-        "aishub",
-        "aisstream"
+        "aishub"
       ]
     },
     {
