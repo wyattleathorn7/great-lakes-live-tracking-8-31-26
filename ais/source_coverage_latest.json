@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-11T10:38:51Z",
+  "fetched_at": "2026-12-11T10:43:48Z",
   "collection_duration_seconds": 180,
   "roster_count": 118,
   "snapshot_position_reports_matched": 33,
@@ -50,23 +50,21 @@
           "316009457",
           "316015050",
           "316017110",
-          "316018880",
           "316023341",
           "316031354",
           "316036229",
+          "316043882",
           "316052496",
           "316055401",
           "316059017",
           "366904890",
           "366904910",
+          "366937150",
           "366937490",
-          "366938710",
           "366938770",
           "366999977",
           "366999978",
-          "366999979",
           "366999980",
-          "367084930",
           "367120990",
           "367511590"
         ],
@@ -76,18 +74,24 @@
           "316002065",
           "316009457",
           "316013966",
-          "316031354",
+          "316015050",
+          "316017110",
+          "316018880",
           "316034846",
           "316036229",
           "316043882",
+          "316055401",
           "316059017",
           "366904890",
+          "366904910",
           "366937150",
           "366938710",
           "366938760",
-          "366938770",
           "366983440",
-          "367084930"
+          "366999978",
+          "366999979",
+          "367084930",
+          "367120990"
         ]
       },
       "upstream_station_mmsi": {
@@ -99,23 +103,21 @@
           "316009457",
           "316015050",
           "316017110",
-          "316018880",
           "316023341",
           "316031354",
           "316036229",
+          "316043882",
           "316052496",
           "316055401",
           "316059017",
           "366904890",
           "366904910",
+          "366937150",
           "366937490",
-          "366938710",
           "366938770",
           "366999977",
           "366999978",
-          "366999979",
           "366999980",
-          "367084930",
           "367120990",
           "367511590"
         ],
@@ -125,71 +127,72 @@
           "316002065",
           "316009457",
           "316013966",
-          "316031354",
+          "316015050",
+          "316017110",
+          "316018880",
           "316034846",
           "316036229",
           "316043882",
+          "316055401",
           "316059017",
           "366904890",
+          "366904910",
           "366937150",
           "366938710",
           "366938760",
-          "366938770",
           "366983440",
-          "367084930"
+          "366999978",
+          "366999979",
+          "367084930",
+          "367120990"
         ]
       }
     },
     "AISStream": {
-      "unique_roster_vessels": 9,
+      "unique_roster_vessels": 4,
       "mmsi": [
-        "316002063",
-        "316002065",
-        "316009457",
-        "316034846",
+        "316017110",
         "316036229",
-        "366904890",
-        "366938710",
-        "366938760",
-        "367084930"
+        "366937150",
+        "367120990"
       ]
     }
   },
   "overlap_mmsi": [
-    "316002063",
-    "316002065",
-    "316009457",
-    "316034846",
+    "316017110",
     "316036229",
-    "366904890",
-    "366938710",
-    "366938760",
-    "367084930"
+    "366937150",
+    "367120990"
   ],
   "open_waters_only_mmsi": [
     "316001635",
     "316001834",
     "316001844",
+    "316002063",
+    "316002065",
+    "316009457",
     "316013966",
     "316015050",
-    "316017110",
     "316018880",
     "316023341",
     "316031354",
+    "316034846",
     "316043882",
     "316052496",
     "316055401",
     "316059017",
+    "366904890",
     "366904910",
-    "366937150",
     "366937490",
+    "366938710",
+    "366938760",
     "366938770",
     "366983440",
     "366999977",
     "366999978",
     "366999979",
     "366999980",
-    "367120990",
+    "367084930",
     "367511590"
   ],
   "aisstream_only_mmsi": [],
@@ -368,8 +371,7 @@
       "vessel": "Sea Eagle II / St Marys Cement II",
       "operator": "Port City",
       "sources": [
-        "Open Waters",
-        "AISStream"
+        "Open Waters"
       ],
       "open_waters_upstream_sources": [
         "aishub",
@@ -381,8 +383,7 @@
       "vessel": "Petite Forte / St Marys Cement",
       "operator": "Port City Canada",
       "sources": [
-        "Open Waters",
-        "AISStream"
+        "Open Waters"
       ],
       "open_waters_upstream_sources": [
         "aishub",
@@ -415,8 +416,7 @@
       "vessel": "Kaministiqua",
       "operator": "Algoma ex Lower Lakes",
       "sources": [
-        "Open Waters",
-        "AISStream"
+        "Open Waters"
       ],
       "open_waters_upstream_sources": [
         "aishub",
@@ -533,7 +533,8 @@
         "Open Waters"
       ],
       "open_waters_upstream_sources": [
-        "aishub"
+        "aishub",
+        "aisstream"
       ]
     },
     {
@@ -555,10 +556,12 @@
       "vessel": "Algoma Endeavour",
       "operator": "Algoma",
       "sources": [
-        "Open Waters"
+        "Open Waters",
+        "AISStream"
       ],
       "open_waters_upstream_sources": [
-        "aishub"
+        "aishub",
+        "aisstream"
       ]
     },
     {
@@ -590,7 +593,7 @@
         "Open Waters"
       ],
       "open_waters_upstream_sources": [
-        "aishub"
+        "aisstream"
       ]
     },
     {
@@ -626,8 +629,7 @@
         "Open Waters"
       ],
       "open_waters_upstream_sources": [
-        "aishub",
-        "aisstream"
+        "aishub"
       ]
     },
     {
@@ -635,8 +637,7 @@
       "vessel": "Algoma Niagara",
       "operator": "Algoma",
       "sources": [
-        "Open Waters",
-        "AISStream"
+        "Open Waters"
       ],
       "open_waters_upstream_sources": [
         "aisstream"
@@ -698,6 +699,7 @@
         "Open Waters"
       ],
       "open_waters_upstream_sources": [
+        "aishub",
         "aisstream"
       ]
     },
@@ -769,7 +771,8 @@
         "Open Waters"
       ],
       "open_waters_upstream_sources": [
-        "aishub"
+        "aishub",
+        "aisstream"
       ]
     },
     {
@@ -894,8 +897,7 @@
       "vessel": "Hon James L Oberstar",
       "operator": "Interlake",
       "sources": [
-        "Open Waters",
-        "AISStream"
+        "Open Waters"
       ],
       "open_waters_upstream_sources": [
         "aishub",
@@ -910,7 +912,8 @@
         "Open Waters"
       ],
       "open_waters_upstream_sources": [
-        "aishub"
+        "aishub",
+        "aisstream"
       ]
     },
     {
@@ -946,9 +949,11 @@
       "vessel": "Karen Andrie / Endeavour",
       "operator": "Andrie",
       "sources": [
-        "Open Waters"
+        "Open Waters",
+        "AISStream"
       ],
       "open_waters_upstream_sources": [
+        "aishub",
         "aisstream"
       ]
     },
@@ -968,11 +973,9 @@
       "vessel": "American Mariner",
       "operator": "ASC→Grand River",
       "sources": [
-        "Open Waters",
-        "AISStream"
+        "Open Waters"
       ],
       "open_waters_upstream_sources": [
-        "aishub",
         "aisstream"
       ]
     },
@@ -981,8 +984,7 @@
       "vessel": "Sam Laud",
       "operator": "ASC",
       "sources": [
-        "Open Waters",
-        "AISStream"
+        "Open Waters"
       ],
       "open_waters_upstream_sources": [
         "aisstream"
@@ -996,8 +998,7 @@
         "Open Waters"
       ],
       "open_waters_upstream_sources": [
-        "aishub",
-        "aisstream"
+        "aishub"
       ]
     },
     {
@@ -1100,7 +1101,8 @@
         "Open Waters"
       ],
       "open_waters_upstream_sources": [
-        "aishub"
+        "aishub",
+        "aisstream"
       ]
     },
     {
@@ -1111,7 +1113,7 @@
         "Open Waters"
       ],
       "open_waters_upstream_sources": [
-        "aishub"
+        "aisstream"
       ]
     },
     {
@@ -1158,11 +1160,9 @@
       "vessel": "Samuel de Champlain / Innovation",
       "operator": "Andrie",
       "sources": [
-        "Open Waters",
-        "AISStream"
+        "Open Waters"
       ],
       "open_waters_upstream_sources": [
-        "aishub",
         "aisstream"
       ]
     },
@@ -1171,10 +1171,12 @@
       "vessel": "American Integrity",
       "operator": "ASC",
       "sources": [
-        "Open Waters"
+        "Open Waters",
+        "AISStream"
       ],
       "open_waters_upstream_sources": [
-        "aishub"
+        "aishub",
+        "aisstream"
       ]
     },
     {
