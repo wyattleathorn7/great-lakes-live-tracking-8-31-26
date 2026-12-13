@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-13T00:09:04Z",
+  "fetched_at": "2026-12-13T00:13:47Z",
   "collection_duration_seconds": 180,
   "roster_count": 118,
   "snapshot_position_reports_matched": 46,
@@ -104,6 +104,9 @@
           "367120990",
           "367480260",
           "368251670"
+        ],
+        "udp:f97f154b7b97": [
+          "316014060"
         ]
       },
       "upstream_station_mmsi": {
@@ -156,34 +159,33 @@
           "367120990",
           "367480260",
           "368251670"
+        ],
+        "udp:f97f154b7b97|udp:f97f154b7b97": [
+          "316014060"
         ]
       }
     },
     "AISStream": {
-      "unique_roster_vessels": 9,
+      "unique_roster_vessels": 7,
       "mmsi": [
-        "316017110",
-        "316029000",
+        "316014060",
+        "316036089",
         "316036228",
         "316050643",
         "316053441",
         "316055401",
-        "366893910",
-        "366938710",
-        "367120990"
+        "366938780"
       ]
     }
   },
   "overlap_mmsi": [
-    "316017110",
-    "316029000",
+    "316014060",
+    "316036089",
     "316036228",
     "316050643",
     "316053441",
     "316055401",
-    "366893910",
-    "366938710",
-    "367120990"
+    "366938780"
   ],
   "open_waters_only_mmsi": [
     "316001635",
@@ -195,31 +197,33 @@
     "316006868",
     "316009457",
     "316013966",
-    "316014060",
     "316015050",
+    "316017110",
     "316018031",
     "316018477",
     "316023341",
     "316026695",
+    "316029000",
     "316034846",
     "316035905",
-    "316036089",
     "316036419",
     "316043882",
     "316051091",
     "316052496",
     "316053597",
     "316059017",
+    "366893910",
     "366904910",
+    "366938710",
     "366938760",
     "366938770",
-    "366938780",
     "366971360",
     "366999978",
     "366999979",
     "366999980",
     "367082230",
     "367084930",
+    "367120990",
     "367340990",
     "367480260",
     "368251670"
@@ -509,10 +513,12 @@
       "vessel": "Algoma Strongfield",
       "operator": "Algoma",
       "sources": [
-        "Open Waters"
+        "Open Waters",
+        "AISStream"
       ],
       "open_waters_upstream_sources": [
-        "aisstream"
+        "aisstream",
+        "udp:f97f154b7b97"
       ]
     },
     {
@@ -580,8 +586,7 @@
       "vessel": "Algoma Endeavour",
       "operator": "Algoma",
       "sources": [
-        "Open Waters",
-        "AISStream"
+        "Open Waters"
       ],
       "open_waters_upstream_sources": [
         "aisstream"
@@ -650,8 +655,7 @@
       "vessel": "CSL Niagara",
       "operator": "CSL",
       "sources": [
-        "Open Waters",
-        "AISStream"
+        "Open Waters"
       ],
       "open_waters_upstream_sources": [
         "aisstream"
@@ -691,7 +695,8 @@
       "vessel": "Algoma Sault",
       "operator": "Algoma",
       "sources": [
-        "Open Waters"
+        "Open Waters",
+        "AISStream"
       ],
       "open_waters_upstream_sources": [
         "aisstream"
@@ -872,8 +877,7 @@
       "vessel": "Alpena",
       "operator": "ILM",
       "sources": [
-        "Open Waters",
-        "AISStream"
+        "Open Waters"
       ],
       "open_waters_upstream_sources": [
         "aisstream"
@@ -1021,8 +1025,7 @@
       "vessel": "American Mariner",
       "operator": "ASC→Grand River",
       "sources": [
-        "Open Waters",
-        "AISStream"
+        "Open Waters"
       ],
       "open_waters_upstream_sources": [
         "aisstream"
@@ -1055,7 +1058,8 @@
       "vessel": "John J Boland",
       "operator": "ASC",
       "sources": [
-        "Open Waters"
+        "Open Waters",
+        "AISStream"
       ],
       "open_waters_upstream_sources": [
         "aisstream"
@@ -1223,8 +1227,7 @@
       "vessel": "American Integrity",
       "operator": "ASC",
       "sources": [
-        "Open Waters",
-        "AISStream"
+        "Open Waters"
       ],
       "open_waters_upstream_sources": [
         "aisstream"
