@@ -1,11 +1,11 @@
 {
-  "fetched_at": "2026-12-20T10:54:29Z",
+  "fetched_at": "2026-12-20T10:59:39Z",
   "collection_duration_seconds": 180,
   "roster_count": 118,
-  "snapshot_position_reports_matched": 41,
+  "snapshot_position_reports_matched": 42,
   "sources": {
     "Open Waters": {
-      "unique_roster_vessels": 41,
+      "unique_roster_vessels": 42,
       "mmsi": [
         "316001633",
         "316001834",
@@ -21,6 +21,7 @@
         "316017110",
         "316018031",
         "316026695",
+        "316029000",
         "316031354",
         "316035905",
         "316036089",
@@ -92,6 +93,9 @@
           "367480260",
           "368183000",
           "368251670"
+        ],
+        "udp:f97f154b7b97": [
+          "316029000"
         ]
       },
       "upstream_station_mmsi": {
@@ -137,6 +141,9 @@
           "367480260",
           "368183000",
           "368251670"
+        ],
+        "udp:f97f154b7b97|udp:f97f154b7b97": [
+          "316029000"
         ]
       }
     },
@@ -161,6 +168,7 @@
     "316017110",
     "316018031",
     "316026695",
+    "316029000",
     "316031354",
     "316035905",
     "316036089",
@@ -217,7 +225,6 @@
     "316018750",
     "316018880",
     "316023341",
-    "316029000",
     "316034846",
     "316036228",
     "316036229",
@@ -610,8 +617,12 @@
       "mmsi": "316029000",
       "vessel": "CSL Niagara",
       "operator": "CSL",
-      "sources": [],
-      "open_waters_upstream_sources": []
+      "sources": [
+        "Open Waters"
+      ],
+      "open_waters_upstream_sources": [
+        "udp:f97f154b7b97"
+      ]
     },
     {
       "mmsi": "316031354",
