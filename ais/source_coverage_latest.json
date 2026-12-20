@@ -1,11 +1,11 @@
 {
-  "fetched_at": "2026-12-20T15:39:21Z",
+  "fetched_at": "2026-12-20T16:04:45Z",
   "collection_duration_seconds": 180,
   "roster_count": 118,
-  "snapshot_position_reports_matched": 43,
+  "snapshot_position_reports_matched": 42,
   "sources": {
     "Open Waters": {
-      "unique_roster_vessels": 43,
+      "unique_roster_vessels": 42,
       "mmsi": [
         "316001633",
         "316001834",
@@ -24,7 +24,6 @@
         "316015050",
         "316017110",
         "316026695",
-        "316029000",
         "316035905",
         "316036089",
         "316051091",
@@ -95,9 +94,11 @@
           "368251670",
           "369812000"
         ],
+        "aisstream": [
+          "316002065"
+        ],
         "udp:f97f154b7b97": [
-          "316002280",
-          "316029000"
+          "316002280"
         ]
       },
       "upstream_station_mmsi": {
@@ -144,18 +145,24 @@
           "368251670",
           "369812000"
         ],
+        "aisstream|aisstream": [
+          "316002065"
+        ],
         "udp:f97f154b7b97|udp:f97f154b7b97": [
-          "316002280",
-          "316029000"
+          "316002280"
         ]
       }
     },
     "AISStream": {
-      "unique_roster_vessels": 0,
-      "mmsi": []
+      "unique_roster_vessels": 1,
+      "mmsi": [
+        "316002065"
+      ]
     }
   },
-  "overlap_mmsi": [],
+  "overlap_mmsi": [
+    "316002065"
+  ],
   "open_waters_only_mmsi": [
     "316001633",
     "316001834",
@@ -163,7 +170,6 @@
     "316001844",
     "316001890",
     "316002063",
-    "316002065",
     "316002280",
     "316006868",
     "316009090",
@@ -174,7 +180,6 @@
     "316015050",
     "316017110",
     "316026695",
-    "316029000",
     "316035905",
     "316036089",
     "316051091",
@@ -226,6 +231,7 @@
     "316018750",
     "316018880",
     "316023341",
+    "316029000",
     "316031354",
     "316034846",
     "316036228",
@@ -386,10 +392,12 @@
       "vessel": "Petite Forte / St Marys Cement",
       "operator": "Port City Canada",
       "sources": [
-        "Open Waters"
+        "Open Waters",
+        "AISStream"
       ],
       "open_waters_upstream_sources": [
-        "aishub"
+        "aishub",
+        "aisstream"
       ]
     },
     {
@@ -632,12 +640,8 @@
       "mmsi": "316029000",
       "vessel": "CSL Niagara",
       "operator": "CSL",
-      "sources": [
-        "Open Waters"
-      ],
-      "open_waters_upstream_sources": [
-        "udp:f97f154b7b97"
-      ]
+      "sources": [],
+      "open_waters_upstream_sources": []
     },
     {
       "mmsi": "316031354",
