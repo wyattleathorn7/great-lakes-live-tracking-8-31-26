@@ -1,11 +1,11 @@
 {
-  "fetched_at": "2026-12-23T11:54:34Z",
+  "fetched_at": "2026-12-23T11:59:32Z",
   "collection_duration_seconds": 180,
   "roster_count": 118,
-  "snapshot_position_reports_matched": 47,
+  "snapshot_position_reports_matched": 48,
   "sources": {
     "Open Waters": {
-      "unique_roster_vessels": 47,
+      "unique_roster_vessels": 48,
       "mmsi": [
         "316001633",
         "316001635",
@@ -26,6 +26,7 @@
         "316018031",
         "316018477",
         "316018750",
+        "316026695",
         "316029000",
         "316034846",
         "316036089",
@@ -108,6 +109,9 @@
         ],
         "station:ed25519:-nO9mHp9kQbgSTEwwXDxwBNnoWhGA_fRhuJVESqGjAU": [
           "316018750"
+        ],
+        "udp:f97f154b7b97": [
+          "316026695"
         ]
       },
       "upstream_station_mmsi": {
@@ -163,6 +167,9 @@
         ],
         "station:ed25519:-nO9mHp9kQbgSTEwwXDxwBNnoWhGA_fRhuJVESqGjAU|station:ed25519:-nO9mHp9kQbgSTEwwXDxwBNnoWhGA_fRhuJVESqGjAU": [
           "316018750"
+        ],
+        "udp:f97f154b7b97|udp:f97f154b7b97": [
+          "316026695"
         ]
       }
     },
@@ -192,6 +199,7 @@
     "316018031",
     "316018477",
     "316018750",
+    "316026695",
     "316029000",
     "316034846",
     "316036089",
@@ -243,7 +251,6 @@
     "316015950",
     "316018880",
     "316023341",
-    "316026695",
     "316031354",
     "316035905",
     "316036228",
@@ -649,8 +656,12 @@
       "mmsi": "316026695",
       "vessel": "CSL Welland",
       "operator": "CSL",
-      "sources": [],
-      "open_waters_upstream_sources": []
+      "sources": [
+        "Open Waters"
+      ],
+      "open_waters_upstream_sources": [
+        "udp:f97f154b7b97"
+      ]
     },
     {
       "mmsi": "316029000",
