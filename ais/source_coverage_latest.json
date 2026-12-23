@@ -1,11 +1,11 @@
 {
-  "fetched_at": "2026-12-23T18:14:32Z",
+  "fetched_at": "2026-12-23T18:19:33Z",
   "collection_duration_seconds": 180,
   "roster_count": 118,
   "snapshot_position_reports_matched": 50,
   "sources": {
     "Open Waters": {
-      "unique_roster_vessels": 50,
+      "unique_roster_vessels": 51,
       "mmsi": [
         "316001633",
         "316001637",
@@ -30,6 +30,7 @@
         "316029000",
         "316035905",
         "316036089",
+        "316036229",
         "316041965",
         "316043882",
         "316051091",
@@ -114,6 +115,9 @@
         ],
         "station:ed25519:-nO9mHp9kQbgSTEwwXDxwBNnoWhGA_fRhuJVESqGjAU": [
           "316018750"
+        ],
+        "udp:f97f154b7b97": [
+          "316036229"
         ]
       },
       "upstream_station_mmsi": {
@@ -172,6 +176,9 @@
         ],
         "station:ed25519:-nO9mHp9kQbgSTEwwXDxwBNnoWhGA_fRhuJVESqGjAU|station:ed25519:-nO9mHp9kQbgSTEwwXDxwBNnoWhGA_fRhuJVESqGjAU": [
           "316018750"
+        ],
+        "udp:f97f154b7b97|udp:f97f154b7b97": [
+          "316036229"
         ]
       }
     },
@@ -205,6 +212,7 @@
     "316029000",
     "316035905",
     "316036089",
+    "316036229",
     "316041965",
     "316043882",
     "316051091",
@@ -258,7 +266,6 @@
     "316031354",
     "316034846",
     "316036228",
-    "316036229",
     "316036419",
     "316044371",
     "316049500",
@@ -723,8 +730,12 @@
       "mmsi": "316036229",
       "vessel": "Algoma Compass",
       "operator": "Algoma",
-      "sources": [],
-      "open_waters_upstream_sources": []
+      "sources": [
+        "Open Waters"
+      ],
+      "open_waters_upstream_sources": [
+        "udp:f97f154b7b97"
+      ]
     },
     {
       "mmsi": "316036419",
