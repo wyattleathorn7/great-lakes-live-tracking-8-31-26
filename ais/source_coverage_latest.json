@@ -1,11 +1,11 @@
 {
-  "fetched_at": "2026-12-26T03:54:27Z",
+  "fetched_at": "2026-12-26T03:59:24Z",
   "collection_duration_seconds": 180,
   "roster_count": 118,
   "snapshot_position_reports_matched": 51,
   "sources": {
     "Open Waters": {
-      "unique_roster_vessels": 51,
+      "unique_roster_vessels": 52,
       "mmsi": [
         "316001633",
         "316001635",
@@ -25,6 +25,7 @@
         "316014160",
         "316017110",
         "316018031",
+        "316018750",
         "316023341",
         "316026695",
         "316029000",
@@ -84,11 +85,11 @@
           "316029000",
           "316035905",
           "316036089",
+          "316036228",
           "316043882",
           "316051091",
           "316052496",
           "316053597",
-          "316055401",
           "316059017",
           "366904890",
           "366904910",
@@ -112,8 +113,10 @@
           "368251670",
           "369812000"
         ],
+        "station:ed25519:-nO9mHp9kQbgSTEwwXDxwBNnoWhGA_fRhuJVESqGjAU": [
+          "316018750"
+        ],
         "udp:3ff4fe68b0f8": [
-          "316036228",
           "316055401"
         ]
       },
@@ -142,11 +145,11 @@
           "316029000",
           "316035905",
           "316036089",
+          "316036228",
           "316043882",
           "316051091",
           "316052496",
           "316053597",
-          "316055401",
           "316059017",
           "366904890",
           "366904910",
@@ -170,8 +173,10 @@
           "368251670",
           "369812000"
         ],
+        "station:ed25519:-nO9mHp9kQbgSTEwwXDxwBNnoWhGA_fRhuJVESqGjAU|station:ed25519:-nO9mHp9kQbgSTEwwXDxwBNnoWhGA_fRhuJVESqGjAU": [
+          "316018750"
+        ],
         "udp:3ff4fe68b0f8|udp:3ff4fe68b0f8": [
-          "316036228",
           "316055401"
         ]
       }
@@ -201,6 +206,7 @@
     "316014160",
     "316017110",
     "316018031",
+    "316018750",
     "316023341",
     "316026695",
     "316029000",
@@ -255,7 +261,6 @@
     "316015860",
     "316015950",
     "316018477",
-    "316018750",
     "316018880",
     "316031354",
     "316034846",
@@ -634,8 +639,12 @@
       "mmsi": "316018750",
       "vessel": "Algoma East Coast",
       "operator": "Algoma Tankers",
-      "sources": [],
-      "open_waters_upstream_sources": []
+      "sources": [
+        "Open Waters"
+      ],
+      "open_waters_upstream_sources": [
+        "station:ed25519:-nO9mHp9kQbgSTEwwXDxwBNnoWhGA_fRhuJVESqGjAU"
+      ]
     },
     {
       "mmsi": "316018880",
@@ -721,7 +730,7 @@
         "Open Waters"
       ],
       "open_waters_upstream_sources": [
-        "udp:3ff4fe68b0f8"
+        "aishub"
       ]
     },
     {
@@ -832,7 +841,6 @@
         "Open Waters"
       ],
       "open_waters_upstream_sources": [
-        "aishub",
         "udp:3ff4fe68b0f8"
       ]
     },
