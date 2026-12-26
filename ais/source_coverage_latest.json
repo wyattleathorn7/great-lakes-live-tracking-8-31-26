@@ -1,11 +1,11 @@
 {
-  "fetched_at": "2026-12-26T13:09:34Z",
+  "fetched_at": "2026-12-26T13:14:21Z",
   "collection_duration_seconds": 180,
   "roster_count": 118,
-  "snapshot_position_reports_matched": 49,
+  "snapshot_position_reports_matched": 48,
   "sources": {
     "Open Waters": {
-      "unique_roster_vessels": 49,
+      "unique_roster_vessels": 48,
       "mmsi": [
         "316001633",
         "316001635",
@@ -54,7 +54,6 @@
         "367341010",
         "367480260",
         "368183000",
-        "368251670",
         "369812000"
       ],
       "upstream_source_mmsi": {
@@ -105,11 +104,11 @@
           "367341010",
           "367480260",
           "368183000",
-          "368251670",
           "369812000"
         ],
         "udp:3ff4fe68b0f8": [
-          "316036228"
+          "316036228",
+          "316055401"
         ]
       },
       "upstream_station_mmsi": {
@@ -160,11 +159,11 @@
           "367341010",
           "367480260",
           "368183000",
-          "368251670",
           "369812000"
         ],
         "udp:3ff4fe68b0f8|udp:3ff4fe68b0f8": [
-          "316036228"
+          "316036228",
+          "316055401"
         ]
       }
     },
@@ -222,7 +221,6 @@
     "367341010",
     "367480260",
     "368183000",
-    "368251670",
     "369812000"
   ],
   "aisstream_only_mmsi": [],
@@ -295,6 +293,7 @@
     "367480250",
     "367511590",
     "367666850",
+    "368251670",
     "369941000"
   ],
   "by_vessel": [
@@ -820,7 +819,8 @@
         "Open Waters"
       ],
       "open_waters_upstream_sources": [
-        "aishub"
+        "aishub",
+        "udp:3ff4fe68b0f8"
       ]
     },
     {
@@ -1295,12 +1295,8 @@
       "mmsi": "368251670",
       "vessel": "Mark W Barker",
       "operator": "Interlake",
-      "sources": [
-        "Open Waters"
-      ],
-      "open_waters_upstream_sources": [
-        "aishub"
-      ]
+      "sources": [],
+      "open_waters_upstream_sources": []
     },
     {
       "mmsi": "369812000",
