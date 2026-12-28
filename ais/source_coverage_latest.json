@@ -1,11 +1,11 @@
 {
-  "fetched_at": "2026-12-28T14:59:31Z",
+  "fetched_at": "2026-12-28T15:04:31Z",
   "collection_duration_seconds": 180,
   "roster_count": 118,
-  "snapshot_position_reports_matched": 47,
+  "snapshot_position_reports_matched": 48,
   "sources": {
     "Open Waters": {
-      "unique_roster_vessels": 47,
+      "unique_roster_vessels": 48,
       "mmsi": [
         "316001633",
         "316001635",
@@ -32,6 +32,7 @@
         "316036229",
         "316041965",
         "316051091",
+        "316053441",
         "316053597",
         "316055401",
         "316059017",
@@ -104,6 +105,9 @@
           "367511590",
           "368183000",
           "369812000"
+        ],
+        "udp:3ff4fe68b0f8": [
+          "316053441"
         ]
       },
       "upstream_station_mmsi": {
@@ -155,6 +159,9 @@
           "367511590",
           "368183000",
           "369812000"
+        ],
+        "udp:3ff4fe68b0f8|udp:3ff4fe68b0f8": [
+          "316053441"
         ]
       }
     },
@@ -190,6 +197,7 @@
     "316036229",
     "316041965",
     "316051091",
+    "316053441",
     "316053597",
     "316055401",
     "316059017",
@@ -246,7 +254,6 @@
     "316050643",
     "316050854",
     "316052496",
-    "316053441",
     "316206000",
     "316286000",
     "366904000",
@@ -784,8 +791,12 @@
       "mmsi": "316053441",
       "vessel": "Algoluna",
       "operator": "Algoma Tankers",
-      "sources": [],
-      "open_waters_upstream_sources": []
+      "sources": [
+        "Open Waters"
+      ],
+      "open_waters_upstream_sources": [
+        "udp:3ff4fe68b0f8"
+      ]
     },
     {
       "mmsi": "316053597",
