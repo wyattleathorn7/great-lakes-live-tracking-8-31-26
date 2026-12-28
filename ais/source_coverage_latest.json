@@ -1,13 +1,14 @@
 {
-  "fetched_at": "2026-12-28T07:39:25Z",
+  "fetched_at": "2026-12-28T07:44:22Z",
   "collection_duration_seconds": 180,
   "roster_count": 118,
   "snapshot_position_reports_matched": 47,
   "sources": {
     "Open Waters": {
-      "unique_roster_vessels": 47,
+      "unique_roster_vessels": 48,
       "mmsi": [
         "316001633",
+        "316001701",
         "316001834",
         "316001836",
         "316001844",
@@ -58,6 +59,7 @@
       "upstream_source_mmsi": {
         "aishub": [
           "316001633",
+          "316001701",
           "316001834",
           "316001836",
           "316001844",
@@ -109,6 +111,7 @@
       "upstream_station_mmsi": {
         "aishub|aishub": [
           "316001633",
+          "316001701",
           "316001834",
           "316001836",
           "316001844",
@@ -166,6 +169,7 @@
   "overlap_mmsi": [],
   "open_waters_only_mmsi": [
     "316001633",
+    "316001701",
     "316001834",
     "316001836",
     "316001844",
@@ -219,7 +223,6 @@
     "316001635",
     "316001637",
     "316001696",
-    "316001701",
     "316002280",
     "316009090",
     "316009457",
@@ -331,8 +334,12 @@
       "mmsi": "316001701",
       "vessel": "John D Leitch",
       "operator": "Algoma",
-      "sources": [],
-      "open_waters_upstream_sources": []
+      "sources": [
+        "Open Waters"
+      ],
+      "open_waters_upstream_sources": [
+        "aishub"
+      ]
     },
     {
       "mmsi": "316001834",
