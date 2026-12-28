@@ -1,13 +1,14 @@
 {
-  "fetched_at": "2026-12-28T09:34:35Z",
+  "fetched_at": "2026-12-28T09:39:28Z",
   "collection_duration_seconds": 180,
   "roster_count": 118,
-  "snapshot_position_reports_matched": 49,
+  "snapshot_position_reports_matched": 50,
   "sources": {
     "Open Waters": {
-      "unique_roster_vessels": 49,
+      "unique_roster_vessels": 50,
       "mmsi": [
         "316001633",
+        "316001637",
         "316001834",
         "316001836",
         "316001844",
@@ -60,6 +61,7 @@
       "upstream_source_mmsi": {
         "aishub": [
           "316001633",
+          "316001637",
           "316001834",
           "316001836",
           "316001844",
@@ -113,6 +115,7 @@
       "upstream_station_mmsi": {
         "aishub|aishub": [
           "316001633",
+          "316001637",
           "316001834",
           "316001836",
           "316001844",
@@ -172,6 +175,7 @@
   "overlap_mmsi": [],
   "open_waters_only_mmsi": [
     "316001633",
+    "316001637",
     "316001834",
     "316001836",
     "316001844",
@@ -225,7 +229,6 @@
   "not_seen_by_either_mmsi": [
     "303457000",
     "316001635",
-    "316001637",
     "316001696",
     "316001701",
     "316002280",
@@ -323,8 +326,12 @@
       "mmsi": "316001637",
       "vessel": "CSL Laurentien",
       "operator": "CSL",
-      "sources": [],
-      "open_waters_upstream_sources": []
+      "sources": [
+        "Open Waters"
+      ],
+      "open_waters_upstream_sources": [
+        "aishub"
+      ]
     },
     {
       "mmsi": "316001696",
