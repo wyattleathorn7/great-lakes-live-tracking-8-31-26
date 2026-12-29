@@ -1,12 +1,13 @@
 {
-  "fetched_at": "2026-12-29T15:24:31Z",
+  "fetched_at": "2026-12-29T15:29:31Z",
   "collection_duration_seconds": 180,
   "roster_count": 118,
-  "snapshot_position_reports_matched": 37,
+  "snapshot_position_reports_matched": 39,
   "sources": {
     "Open Waters": {
-      "unique_roster_vessels": 37,
+      "unique_roster_vessels": 39,
       "mmsi": [
+        "316001633",
         "316001635",
         "316001637",
         "316001836",
@@ -42,11 +43,13 @@
         "367120990",
         "367121040",
         "367480260",
+        "367511590",
         "368183000",
         "369812000"
       ],
       "upstream_source_mmsi": {
         "aishub": [
+          "316001633",
           "316001635",
           "316001637",
           "316001836",
@@ -82,12 +85,14 @@
           "367120990",
           "367121040",
           "367480260",
+          "367511590",
           "368183000",
           "369812000"
         ]
       },
       "upstream_station_mmsi": {
         "aishub|aishub": [
+          "316001633",
           "316001635",
           "316001637",
           "316001836",
@@ -123,6 +128,7 @@
           "367120990",
           "367121040",
           "367480260",
+          "367511590",
           "368183000",
           "369812000"
         ]
@@ -135,6 +141,7 @@
   },
   "overlap_mmsi": [],
   "open_waters_only_mmsi": [
+    "316001633",
     "316001635",
     "316001637",
     "316001836",
@@ -170,13 +177,13 @@
     "367120990",
     "367121040",
     "367480260",
+    "367511590",
     "368183000",
     "369812000"
   ],
   "aisstream_only_mmsi": [],
   "not_seen_by_either_mmsi": [
     "303457000",
-    "316001633",
     "316001696",
     "316001701",
     "316001834",
@@ -252,7 +259,6 @@
     "367340990",
     "367341010",
     "367480250",
-    "367511590",
     "367666850",
     "368251670",
     "369941000"
@@ -269,8 +275,12 @@
       "mmsi": "316001633",
       "vessel": "CSL Assiniboine",
       "operator": "CSL",
-      "sources": [],
-      "open_waters_upstream_sources": []
+      "sources": [
+        "Open Waters"
+      ],
+      "open_waters_upstream_sources": [
+        "aishub"
+      ]
     },
     {
       "mmsi": "316001635",
@@ -1186,8 +1196,12 @@
       "mmsi": "367511590",
       "vessel": "Defiance / Ashtabula",
       "operator": "Grand River",
-      "sources": [],
-      "open_waters_upstream_sources": []
+      "sources": [
+        "Open Waters"
+      ],
+      "open_waters_upstream_sources": [
+        "aishub"
+      ]
     },
     {
       "mmsi": "367666850",
