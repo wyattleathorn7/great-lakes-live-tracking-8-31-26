@@ -1,11 +1,11 @@
 {
-  "fetched_at": "2026-12-29T07:19:26Z",
+  "fetched_at": "2026-12-29T07:24:26Z",
   "collection_duration_seconds": 180,
   "roster_count": 118,
   "snapshot_position_reports_matched": 41,
   "sources": {
     "Open Waters": {
-      "unique_roster_vessels": 41,
+      "unique_roster_vessels": 42,
       "mmsi": [
         "316001635",
         "316001637",
@@ -25,6 +25,7 @@
         "316018031",
         "316018750",
         "316023341",
+        "316034846",
         "316036228",
         "316041965",
         "316051091",
@@ -92,6 +93,9 @@
           "367480260",
           "367511590",
           "368183000"
+        ],
+        "udp:3ff4fe68b0f8": [
+          "316034846"
         ]
       },
       "upstream_station_mmsi": {
@@ -137,6 +141,9 @@
           "367480260",
           "367511590",
           "368183000"
+        ],
+        "udp:3ff4fe68b0f8|udp:3ff4fe68b0f8": [
+          "316034846"
         ]
       }
     },
@@ -165,6 +172,7 @@
     "316018031",
     "316018750",
     "316023341",
+    "316034846",
     "316036228",
     "316041965",
     "316051091",
@@ -215,7 +223,6 @@
     "316026695",
     "316029000",
     "316031354",
-    "316034846",
     "316035905",
     "316036089",
     "316036229",
@@ -640,8 +647,12 @@
       "mmsi": "316034846",
       "vessel": "Algoma Niagara",
       "operator": "Algoma",
-      "sources": [],
-      "open_waters_upstream_sources": []
+      "sources": [
+        "Open Waters"
+      ],
+      "open_waters_upstream_sources": [
+        "udp:3ff4fe68b0f8"
+      ]
     },
     {
       "mmsi": "316035905",
