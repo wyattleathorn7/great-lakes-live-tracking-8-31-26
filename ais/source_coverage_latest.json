@@ -1,13 +1,12 @@
 {
-  "fetched_at": "2026-12-29T19:54:49Z",
+  "fetched_at": "2026-12-29T19:59:26Z",
   "collection_duration_seconds": 180,
   "roster_count": 118,
-  "snapshot_position_reports_matched": 42,
+  "snapshot_position_reports_matched": 41,
   "sources": {
     "Open Waters": {
       "unique_roster_vessels": 42,
       "mmsi": [
-        "316001633",
         "316001635",
         "316001637",
         "316001834",
@@ -24,6 +23,7 @@
         "316017110",
         "316018031",
         "316018477",
+        "316018750",
         "316023341",
         "316026695",
         "316029000",
@@ -52,7 +52,6 @@
       ],
       "upstream_source_mmsi": {
         "aishub": [
-          "316001633",
           "316001635",
           "316001637",
           "316001834",
@@ -69,6 +68,7 @@
           "316017110",
           "316018031",
           "316018477",
+          "316018750",
           "316023341",
           "316026695",
           "316029000",
@@ -101,7 +101,6 @@
       },
       "upstream_station_mmsi": {
         "aishub|aishub": [
-          "316001633",
           "316001635",
           "316001637",
           "316001834",
@@ -118,6 +117,7 @@
           "316017110",
           "316018031",
           "316018477",
+          "316018750",
           "316023341",
           "316026695",
           "316029000",
@@ -156,7 +156,6 @@
   },
   "overlap_mmsi": [],
   "open_waters_only_mmsi": [
-    "316001633",
     "316001635",
     "316001637",
     "316001834",
@@ -173,6 +172,7 @@
     "316017110",
     "316018031",
     "316018477",
+    "316018750",
     "316023341",
     "316026695",
     "316029000",
@@ -202,6 +202,7 @@
   "aisstream_only_mmsi": [],
   "not_seen_by_either_mmsi": [
     "303457000",
+    "316001633",
     "316001696",
     "316001701",
     "316001890",
@@ -220,7 +221,6 @@
     "316015050",
     "316015860",
     "316015950",
-    "316018750",
     "316018880",
     "316036228",
     "316036229",
@@ -290,12 +290,8 @@
       "mmsi": "316001633",
       "vessel": "CSL Assiniboine",
       "operator": "CSL",
-      "sources": [
-        "Open Waters"
-      ],
-      "open_waters_upstream_sources": [
-        "aishub"
-      ]
+      "sources": [],
+      "open_waters_upstream_sources": []
     },
     {
       "mmsi": "316001635",
@@ -604,8 +600,12 @@
       "mmsi": "316018750",
       "vessel": "Algoma East Coast",
       "operator": "Algoma Tankers",
-      "sources": [],
-      "open_waters_upstream_sources": []
+      "sources": [
+        "Open Waters"
+      ],
+      "open_waters_upstream_sources": [
+        "aishub"
+      ]
     },
     {
       "mmsi": "316018880",
