@@ -1,11 +1,11 @@
 {
-  "fetched_at": "2026-12-31T13:29:09Z",
+  "fetched_at": "2026-12-31T13:34:13Z",
   "collection_duration_seconds": 180,
   "roster_count": 118,
-  "snapshot_position_reports_matched": 49,
+  "snapshot_position_reports_matched": 50,
   "sources": {
     "Open Waters": {
-      "unique_roster_vessels": 49,
+      "unique_roster_vessels": 50,
       "mmsi": [
         "316001633",
         "316001635",
@@ -55,11 +55,13 @@
         "367341010",
         "367511590",
         "368183000",
+        "368251670",
         "369812000"
       ],
       "upstream_source_mmsi": {
         "aishub": [
           "316001633",
+          "316001637",
           "316001701",
           "316001834",
           "316001836",
@@ -101,6 +103,7 @@
           "367341010",
           "367511590",
           "368183000",
+          "368251670",
           "369812000"
         ],
         "station:ed25519:TPSxe3jGzw7hsztfArvDP0KTXoCUxvPSy0xU4d_htzU": [
@@ -116,6 +119,7 @@
       "upstream_station_mmsi": {
         "aishub|aishub": [
           "316001633",
+          "316001637",
           "316001701",
           "316001834",
           "316001836",
@@ -157,6 +161,7 @@
           "367341010",
           "367511590",
           "368183000",
+          "368251670",
           "369812000"
         ],
         "station:ed25519:TPSxe3jGzw7hsztfArvDP0KTXoCUxvPSy0xU4d_htzU|station:ed25519:TPSxe3jGzw7hsztfArvDP0KTXoCUxvPSy0xU4d_htzU": [
@@ -225,6 +230,7 @@
     "367341010",
     "367511590",
     "368183000",
+    "368251670",
     "369812000"
   ],
   "aisstream_only_mmsi": [],
@@ -296,7 +302,6 @@
     "367480250",
     "367480260",
     "367666850",
-    "368251670",
     "369941000"
   ],
   "by_vessel": [
@@ -337,6 +342,7 @@
         "Open Waters"
       ],
       "open_waters_upstream_sources": [
+        "aishub",
         "station:ed25519:TPSxe3jGzw7hsztfArvDP0KTXoCUxvPSy0xU4d_htzU"
       ]
     },
@@ -1302,8 +1308,12 @@
       "mmsi": "368251670",
       "vessel": "Mark W Barker",
       "operator": "Interlake",
-      "sources": [],
-      "open_waters_upstream_sources": []
+      "sources": [
+        "Open Waters"
+      ],
+      "open_waters_upstream_sources": [
+        "aishub"
+      ]
     },
     {
       "mmsi": "369812000",
