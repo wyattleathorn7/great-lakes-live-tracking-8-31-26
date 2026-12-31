@@ -1,11 +1,11 @@
 {
-  "fetched_at": "2026-12-31T14:29:00Z",
+  "fetched_at": "2026-12-31T14:34:05Z",
   "collection_duration_seconds": 180,
   "roster_count": 118,
-  "snapshot_position_reports_matched": 46,
+  "snapshot_position_reports_matched": 47,
   "sources": {
     "Open Waters": {
-      "unique_roster_vessels": 46,
+      "unique_roster_vessels": 47,
       "mmsi": [
         "316001633",
         "316001635",
@@ -32,6 +32,7 @@
         "316051091",
         "316052496",
         "316053441",
+        "316055401",
         "316059017",
         "338888000",
         "366893910",
@@ -104,6 +105,9 @@
           "316036419",
           "316041965",
           "316059017"
+        ],
+        "udp:3ff4fe68b0f8": [
+          "316055401"
         ]
       },
       "upstream_station_mmsi": {
@@ -156,6 +160,9 @@
           "316036419",
           "316041965",
           "316059017"
+        ],
+        "udp:3ff4fe68b0f8|udp:3ff4fe68b0f8": [
+          "316055401"
         ]
       }
     },
@@ -191,6 +198,7 @@
     "316051091",
     "316052496",
     "316053441",
+    "316055401",
     "316059017",
     "338888000",
     "366893910",
@@ -248,7 +256,6 @@
     "316050643",
     "316050854",
     "316053597",
-    "316055401",
     "316206000",
     "316286000",
     "366904000",
@@ -799,8 +806,12 @@
       "mmsi": "316055401",
       "vessel": "Algosolis",
       "operator": "Algoma Tankers",
-      "sources": [],
-      "open_waters_upstream_sources": []
+      "sources": [
+        "Open Waters"
+      ],
+      "open_waters_upstream_sources": [
+        "udp:3ff4fe68b0f8"
+      ]
     },
     {
       "mmsi": "316059017",
