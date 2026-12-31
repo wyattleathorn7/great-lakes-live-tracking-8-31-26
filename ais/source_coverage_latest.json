@@ -1,8 +1,8 @@
 {
-  "fetched_at": "2026-12-31T17:54:01Z",
+  "fetched_at": "2026-12-31T17:59:05Z",
   "collection_duration_seconds": 180,
   "roster_count": 118,
-  "snapshot_position_reports_matched": 43,
+  "snapshot_position_reports_matched": 42,
   "sources": {
     "Open Waters": {
       "unique_roster_vessels": 43,
@@ -34,7 +34,6 @@
         "316051091",
         "316052496",
         "316053441",
-        "316055401",
         "316059017",
         "338888000",
         "366937490",
@@ -49,6 +48,7 @@
         "367082230",
         "367121040",
         "367341010",
+        "368183000",
         "369812000"
       ],
       "upstream_source_mmsi": {
@@ -85,6 +85,7 @@
           "367082230",
           "367121040",
           "367341010",
+          "368183000",
           "369812000"
         ],
         "station:ed25519:0oK9HsG3KXMrPEUGOfUw4avKlN3MPkY4ftYrNLnBhEc": [
@@ -100,8 +101,7 @@
           "316059017"
         ],
         "udp:3ff4fe68b0f8": [
-          "316002280",
-          "316055401"
+          "316002280"
         ]
       },
       "upstream_station_mmsi": {
@@ -138,6 +138,7 @@
           "367082230",
           "367121040",
           "367341010",
+          "368183000",
           "369812000"
         ],
         "station:ed25519:0oK9HsG3KXMrPEUGOfUw4avKlN3MPkY4ftYrNLnBhEc|station:ed25519:0oK9HsG3KXMrPEUGOfUw4avKlN3MPkY4ftYrNLnBhEc": [
@@ -153,8 +154,7 @@
           "316059017"
         ],
         "udp:3ff4fe68b0f8|udp:3ff4fe68b0f8": [
-          "316002280",
-          "316055401"
+          "316002280"
         ]
       }
     },
@@ -192,7 +192,6 @@
     "316051091",
     "316052496",
     "316053441",
-    "316055401",
     "316059017",
     "338888000",
     "366937490",
@@ -207,6 +206,7 @@
     "367082230",
     "367121040",
     "367341010",
+    "368183000",
     "369812000"
   ],
   "aisstream_only_mmsi": [],
@@ -242,6 +242,7 @@
     "316050643",
     "316050854",
     "316053597",
+    "316055401",
     "316206000",
     "316286000",
     "366893910",
@@ -283,7 +284,6 @@
     "367480260",
     "367511590",
     "367666850",
-    "368183000",
     "368251670",
     "369941000"
   ],
@@ -806,12 +806,8 @@
       "mmsi": "316055401",
       "vessel": "Algosolis",
       "operator": "Algoma Tankers",
-      "sources": [
-        "Open Waters"
-      ],
-      "open_waters_upstream_sources": [
-        "udp:3ff4fe68b0f8"
-      ]
+      "sources": [],
+      "open_waters_upstream_sources": []
     },
     {
       "mmsi": "316059017",
@@ -1258,8 +1254,12 @@
       "mmsi": "368183000",
       "vessel": "Great Republic",
       "operator": "GLF",
-      "sources": [],
-      "open_waters_upstream_sources": []
+      "sources": [
+        "Open Waters"
+      ],
+      "open_waters_upstream_sources": [
+        "aishub"
+      ]
     },
     {
       "mmsi": "368251670",
