@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-31T09:34:01Z",
+  "fetched_at": "2026-12-31T09:39:01Z",
   "collection_duration_seconds": 180,
   "roster_count": 118,
   "snapshot_position_reports_matched": 41,
@@ -7,7 +7,6 @@
     "Open Waters": {
       "unique_roster_vessels": 41,
       "mmsi": [
-        "316001633",
         "316001635",
         "316001637",
         "316001834",
@@ -47,12 +46,11 @@
         "367121040",
         "367511590",
         "368183000",
-        "368251670"
+        "368251670",
+        "369812000"
       ],
       "upstream_source_mmsi": {
         "aishub": [
-          "316001633",
-          "316001637",
           "316001834",
           "316001836",
           "316001844",
@@ -73,7 +71,6 @@
           "316052496",
           "316053441",
           "316055401",
-          "316059017",
           "366893910",
           "366937490",
           "366938760",
@@ -86,7 +83,8 @@
           "367121040",
           "367511590",
           "368183000",
-          "368251670"
+          "368251670",
+          "369812000"
         ],
         "station:ed25519:TPSxe3jGzw7hsztfArvDP0KTXoCUxvPSy0xU4d_htzU": [
           "316001635",
@@ -100,8 +98,6 @@
       },
       "upstream_station_mmsi": {
         "aishub|aishub": [
-          "316001633",
-          "316001637",
           "316001834",
           "316001836",
           "316001844",
@@ -122,7 +118,6 @@
           "316052496",
           "316053441",
           "316055401",
-          "316059017",
           "366893910",
           "366937490",
           "366938760",
@@ -135,7 +130,8 @@
           "367121040",
           "367511590",
           "368183000",
-          "368251670"
+          "368251670",
+          "369812000"
         ],
         "station:ed25519:TPSxe3jGzw7hsztfArvDP0KTXoCUxvPSy0xU4d_htzU|station:ed25519:TPSxe3jGzw7hsztfArvDP0KTXoCUxvPSy0xU4d_htzU": [
           "316001635",
@@ -155,7 +151,6 @@
   },
   "overlap_mmsi": [],
   "open_waters_only_mmsi": [
-    "316001633",
     "316001635",
     "316001637",
     "316001834",
@@ -195,11 +190,13 @@
     "367121040",
     "367511590",
     "368183000",
-    "368251670"
+    "368251670",
+    "369812000"
   ],
   "aisstream_only_mmsi": [],
   "not_seen_by_either_mmsi": [
     "303457000",
+    "316001633",
     "316001696",
     "316001701",
     "316001890",
@@ -274,7 +271,6 @@
     "367480250",
     "367480260",
     "367666850",
-    "369812000",
     "369941000"
   ],
   "by_vessel": [
@@ -289,12 +285,8 @@
       "mmsi": "316001633",
       "vessel": "CSL Assiniboine",
       "operator": "CSL",
-      "sources": [
-        "Open Waters"
-      ],
-      "open_waters_upstream_sources": [
-        "aishub"
-      ]
+      "sources": [],
+      "open_waters_upstream_sources": []
     },
     {
       "mmsi": "316001635",
@@ -315,7 +307,6 @@
         "Open Waters"
       ],
       "open_waters_upstream_sources": [
-        "aishub",
         "station:ed25519:TPSxe3jGzw7hsztfArvDP0KTXoCUxvPSy0xU4d_htzU"
       ]
     },
@@ -808,7 +799,6 @@
         "Open Waters"
       ],
       "open_waters_upstream_sources": [
-        "aishub",
         "station:ed25519:TPSxe3jGzw7hsztfArvDP0KTXoCUxvPSy0xU4d_htzU"
       ]
     },
@@ -1260,8 +1250,12 @@
       "mmsi": "369812000",
       "vessel": "Caroline McKee / Commander",
       "operator": "Port City",
-      "sources": [],
-      "open_waters_upstream_sources": []
+      "sources": [
+        "Open Waters"
+      ],
+      "open_waters_upstream_sources": [
+        "aishub"
+      ]
     },
     {
       "mmsi": "369941000",
