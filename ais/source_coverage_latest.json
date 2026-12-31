@@ -1,15 +1,15 @@
 {
-  "fetched_at": "2026-12-31T09:04:16Z",
+  "fetched_at": "2026-12-31T09:09:04Z",
   "collection_duration_seconds": 180,
   "roster_count": 118,
-  "snapshot_position_reports_matched": 40,
+  "snapshot_position_reports_matched": 39,
   "sources": {
     "Open Waters": {
-      "unique_roster_vessels": 40,
+      "unique_roster_vessels": 39,
       "mmsi": [
+        "316001633",
         "316001635",
         "316001637",
-        "316001701",
         "316001834",
         "316001836",
         "316001844",
@@ -34,7 +34,6 @@
         "316055401",
         "316059017",
         "366893910",
-        "366904910",
         "366937490",
         "366938760",
         "366938770",
@@ -50,7 +49,7 @@
       ],
       "upstream_source_mmsi": {
         "aishub": [
-          "316001701",
+          "316001633",
           "316001834",
           "316001836",
           "316001844",
@@ -70,7 +69,6 @@
           "316053441",
           "316055401",
           "366893910",
-          "366904910",
           "366937490",
           "366938760",
           "366938770",
@@ -96,7 +94,7 @@
       },
       "upstream_station_mmsi": {
         "aishub|aishub": [
-          "316001701",
+          "316001633",
           "316001834",
           "316001836",
           "316001844",
@@ -116,7 +114,6 @@
           "316053441",
           "316055401",
           "366893910",
-          "366904910",
           "366937490",
           "366938760",
           "366938770",
@@ -148,9 +145,9 @@
   },
   "overlap_mmsi": [],
   "open_waters_only_mmsi": [
+    "316001633",
     "316001635",
     "316001637",
-    "316001701",
     "316001834",
     "316001836",
     "316001844",
@@ -175,7 +172,6 @@
     "316055401",
     "316059017",
     "366893910",
-    "366904910",
     "366937490",
     "366938760",
     "366938770",
@@ -192,8 +188,8 @@
   "aisstream_only_mmsi": [],
   "not_seen_by_either_mmsi": [
     "303457000",
-    "316001633",
     "316001696",
+    "316001701",
     "316001890",
     "316002280",
     "316009090",
@@ -240,6 +236,7 @@
     "366904770",
     "366904830",
     "366904890",
+    "366904910",
     "366905000",
     "366905130",
     "366905620",
@@ -282,8 +279,12 @@
       "mmsi": "316001633",
       "vessel": "CSL Assiniboine",
       "operator": "CSL",
-      "sources": [],
-      "open_waters_upstream_sources": []
+      "sources": [
+        "Open Waters"
+      ],
+      "open_waters_upstream_sources": [
+        "aishub"
+      ]
     },
     {
       "mmsi": "316001635",
@@ -318,12 +319,8 @@
       "mmsi": "316001701",
       "vessel": "John D Leitch",
       "operator": "Algoma",
-      "sources": [
-        "Open Waters"
-      ],
-      "open_waters_upstream_sources": [
-        "aishub"
-      ]
+      "sources": [],
+      "open_waters_upstream_sources": []
     },
     {
       "mmsi": "316001834",
@@ -915,12 +912,8 @@
       "mmsi": "366904910",
       "vessel": "Kaye E Barker",
       "operator": "Interlake",
-      "sources": [
-        "Open Waters"
-      ],
-      "open_waters_upstream_sources": [
-        "aishub"
-      ]
+      "sources": [],
+      "open_waters_upstream_sources": []
     },
     {
       "mmsi": "366905000",
