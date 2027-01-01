@@ -1,11 +1,11 @@
 {
-  "fetched_at": "2026-12-31T23:58:57Z",
+  "fetched_at": "2027-01-01T00:04:16Z",
   "collection_duration_seconds": 180,
   "roster_count": 118,
-  "snapshot_position_reports_matched": 36,
+  "snapshot_position_reports_matched": 37,
   "sources": {
     "Open Waters": {
-      "unique_roster_vessels": 36,
+      "unique_roster_vessels": 37,
       "mmsi": [
         "316001633",
         "316001635",
@@ -17,6 +17,7 @@
         "316002065",
         "316006868",
         "316014170",
+        "316018031",
         "316018477",
         "316023341",
         "316026695",
@@ -84,6 +85,9 @@
           "316001637",
           "316023341",
           "316041965"
+        ],
+        "udp:3ff4fe68b0f8": [
+          "316018031"
         ]
       },
       "upstream_station_mmsi": {
@@ -126,6 +130,9 @@
           "316001637",
           "316023341",
           "316041965"
+        ],
+        "udp:3ff4fe68b0f8|udp:3ff4fe68b0f8": [
+          "316018031"
         ]
       }
     },
@@ -146,6 +153,7 @@
     "316002065",
     "316006868",
     "316014170",
+    "316018031",
     "316018477",
     "316023341",
     "316026695",
@@ -199,7 +207,6 @@
     "316015860",
     "316015950",
     "316017110",
-    "316018031",
     "316018750",
     "316018880",
     "316031354",
@@ -541,8 +548,12 @@
       "mmsi": "316018031",
       "vessel": "Algoma Guardian",
       "operator": "Algoma",
-      "sources": [],
-      "open_waters_upstream_sources": []
+      "sources": [
+        "Open Waters"
+      ],
+      "open_waters_upstream_sources": [
+        "udp:3ff4fe68b0f8"
+      ]
     },
     {
       "mmsi": "316018477",
